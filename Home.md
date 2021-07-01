@@ -161,7 +161,7 @@ tta.Scale(scales=[0.75, 1, 1.25])
 
 실험 결과 대부분 기본 Faster R-CNN 결과와 비슷했지만 수달님이 쓰신 Augmentation과 Multiscale Training은 성능이 잘 나와서 이 두 개를 최종 Augmentation 기법으로 채택하였다.
 
-## 그 외
+### 그 외
 
 `2021.05.18 - 2021.05.19`
 
